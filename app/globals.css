@@ -2,7 +2,7 @@
   color-scheme: light;
   --background: #ffffff;
   --foreground: #23231f;
-  --gold: #a78022;
+  --gold: #FBB43C;
 }
 
 * { box-sizing: border-box; }
@@ -14,7 +14,7 @@ body {
   font-family: Arial, Helvetica, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
-::selection { background: #e9d797; color: #23231f; }
+::selection { background: #FBB43C66; color: #23231f; }
 
 .coming-soon {
   position: relative;
@@ -43,7 +43,7 @@ body {
   width: clamp(320px, 55vw, 900px);
   aspect-ratio: 1;
   border-radius: 50%;
-  background: radial-gradient(circle, #d7b84c2e 0%, #e9d79017 35%, transparent 68%);
+  background: radial-gradient(circle, #FBB43C2e 0%, #FBB43C17 35%, transparent 68%);
   animation: drift 18s ease-in-out infinite alternate;
   will-change: transform;
 }
@@ -55,13 +55,13 @@ body {
   left: 50%;
   width: max(760px, 85vw);
   aspect-ratio: 1;
-  border: 1px solid #b08b2926;
+  border: 1px solid #FBB43C26;
   border-radius: 50%;
   animation: orbit-turn 48s linear infinite;
 }
 .orbit-one { --tilt: -28deg; --flatten: .56; }
-.orbit-two { --tilt: 32deg; --flatten: .75; width: max(880px, 104vw); animation-duration: 65s; animation-direction: reverse; border-color: #b08b291c; }
-.orbit-three { --tilt: -12deg; --flatten: .94; width: max(1100px, 126vw); animation-duration: 85s; border-style: dashed; border-color: #b08b291b; }
+.orbit-two { --tilt: 32deg; --flatten: .75; width: max(880px, 104vw); animation-duration: 65s; animation-direction: reverse; border-color: #FBB43C1c; }
+.orbit-three { --tilt: -12deg; --flatten: .94; width: max(1100px, 126vw); animation-duration: 85s; border-style: dashed; border-color: #FBB43C1b; }
 .orbit > span {
   position: absolute;
   left: calc(50% - 4px);
@@ -69,13 +69,13 @@ body {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #c3a04d;
-  box-shadow: 0 0 18px #c3a04d50;
+  background: var(--gold);
+  box-shadow: 0 0 18px #FBB43C50;
 }
 .orbit-two > span { width: 5px; height: 5px; top: -3px; }
 .floating-spark {
   position: absolute;
-  color: #b8954266;
+  color: #FBB43C66;
   font-size: 22px;
   font-weight: 300;
   animation: float 7s ease-in-out infinite;
@@ -103,7 +103,7 @@ body {
   width: 104px;
   height: 104px;
   margin: 0 auto 36px;
-  border: 1px solid #b08b2929;
+  border: 1px solid #FBB43C29;
   border-radius: 50%;
   background: #fff9;
   animation: float 7s ease-in-out infinite;
@@ -111,8 +111,9 @@ body {
 .hero-mark {
   display: block;
   width: 46px;
-  height: auto;
-  filter: brightness(0) saturate(100%) invert(51%) sepia(57%) saturate(572%) hue-rotate(5deg) brightness(90%) contrast(89%);
+  aspect-ratio: 54 / 64;
+  background: var(--gold);
+  mask: url("/edunautics-mark.webp") center / contain no-repeat;
 }
 h1 {
   margin: 0;
@@ -139,7 +140,7 @@ h1 em {
   width: 4px;
   height: 4px;
   border-radius: 50%;
-  background: #ac892f;
+  background: var(--gold);
   animation: breathe 2.4s ease-in-out infinite;
 }
 .launch-indicator > span:nth-child(2) { animation-delay: .25s; }

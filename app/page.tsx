@@ -28,7 +28,7 @@ export default function Home() {
       <main id="main-content" className="hero">
         <div className="hero-content">
           <div className="brand-seal" aria-hidden="true">
-            <Image src="/edunautics-mark.webp" alt="" width={54} height={64} className="hero-mark" preload />
+            <span className="hero-mark" />
           </div>
           <h1>Coming <em>soon.</em></h1>
           <p>A new chapter. The same curiosity.</p>
