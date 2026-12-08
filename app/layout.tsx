@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description: "Edunautics. Coming soon. A new chapter. The same curiosity.",
   applicationName: "Edunautics",
   openGraph: {
-    title: "Edunautics — Coming Soon",
+    title: "Edunautics ...... Coming Soon",
     description: "A new chapter. The same curiosity.",
     siteName: "Edunautics",
     type: "website",
